@@ -1,0 +1,8 @@
+[facebook](https://www.facebook.com/Davitransnet/)
+[linkedin](https://www.linkedin.com/in/davitrans-net-783b01155/)
+[medium](https://medium.com/@davitransnet)
+[wordpress](https://davitrans.wordpress.com/)
+[weebly](https://davitransnet.weebly.com/)
+[jimdo](http://davitransnet.jimdo.com/)
+[tumblr](https://davitransnet.tumblr.com/)
+[davitransnet](https://davitransnet.blogspot.com/)
